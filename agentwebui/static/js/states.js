@@ -91,7 +91,7 @@ export function SignIn() {
           <span class="pv-comp"><span></span></span></div>
       </div>
       <div style="position: relative; max-width: 440px">
-        <div style="font-size: 26px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.2">Every model you use, in one place you own.</div>
+        <div style="font-size: 26px; font-weight: 600; letter-spacing: -0.03em; line-height: 1.2">Exelyn AI — Chat. Code. Create.</div>
         <div class="brand-points">
           <span><${Icon} name="model" />Cloud and local models side by side</span>
           <span><${Icon} name="agent" />Claude Code, Codex, Hermes and other agents in the same chat</span>

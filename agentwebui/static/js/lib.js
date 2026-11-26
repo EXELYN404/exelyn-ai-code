@@ -115,9 +115,8 @@ export function navigate(hash) {
   else window.dispatchEvent(new HashChangeEvent('hashchange'));
 }
 
-export function greeting(date = new Date()) {
-  const h = date.getHours();
-  return h < 5 ? 'Good evening' : h < 12 ? 'Good morning' : h < 18 ? 'Good afternoon' : 'Good evening';
+export function greeting() {
+  return 'Exelyn AI';
 }
 
 export function dayGroup(seconds, now = new Date()) {

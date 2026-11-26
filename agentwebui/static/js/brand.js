@@ -37,19 +37,20 @@ export function logoUrl(p, small = false) {
 }
 
 // The tiles have their own corners; a BRAND_LOGO image is rounded here.
-export function BrandLogo({ size, alt = '', style = '' }) {
-  const prefs = useStore((s) => s.prefs);
+export function BrandLogo({ size, alt = 'Exelyn AI', style = '' }) {
+  // Always use the new Exelyn AI logo for branding
+  const logoPath = '/static/logo.svg';
   const round = OWN ? `border-radius: ${Math.round(size * 0.3)}px; ` : '';
-  return html`<img src=${logoUrl(prefs, size <= 20)} alt=${alt} width=${size} height=${size} style=${round + style} />`;
+  return html`<img src=${logoPath} alt=${alt} width=${size} height=${size} style=${round + style} />`;
 }
 
 // The tab and home-screen icons follow the theme too. A browser tab can be light or dark, so High contrast gets a
-// black tile there; the home screen needs a PNG, which only the inks with files have.
+// black tile there; the home screen now uses the Exelyn AI logo.
 function setIcons(p) {
   if (OWN || !p) return;
-  const i = ink(p), tile = i === 'hc' ? '#000000' : i;
-  document.querySelector('link[rel="icon"]')?.setAttribute('href', INKS.has(tile) ? asset(`favicon-${tile}.svg`) : draw(tile, true));
-  document.querySelector('link[rel="apple-touch-icon"]')?.setAttribute('href', asset(`apple-${INKS.has(tile) ? tile : 'violet'}.png`));
+  // Always use the Exelyn AI logo for favicon and apple-touch-icon
+  document.querySelector('link[rel="icon"]')?.setAttribute('href', '/static/logo-mark.svg');
+  document.querySelector('link[rel="apple-touch-icon"]')?.setAttribute('href', '/static/logo-mark.svg');
 }
 let shown;
 store.subscribe((s) => { if (s.prefs !== shown) setIcons(shown = s.prefs); });
