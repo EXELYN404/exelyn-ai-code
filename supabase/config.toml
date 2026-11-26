@@ -1,0 +1,24 @@
+# Supabase Configuration for Exelyn AI
+# These values should be set in your .env file when deploying to Supabase
+
+# Supabase Project URL (from Supabase dashboard)
+NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
+
+# Supabase Anonymous Key (from Supabase dashboard)
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
+
+# Supabase Service Role Key (for server-side operations)
+SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
+
+# Frontend only: this is the anonymous key used for sign-in, RLS, etc.
+# The service role key should only be used in server-side functions
+
+# Encryption secret for sensitive data (32+ characters)
+# Used to encrypt per-user API keys before storing in Supabase
+ENCRYPTION_SECRET=your-32-plus-character-secret
+
+# Environment
+NEXT_PUBLIC_SUPABASE_ENV=production
+
+# Optional: Site URL for OAuth redirect
+SITE_URL=https://exelyn.ai
