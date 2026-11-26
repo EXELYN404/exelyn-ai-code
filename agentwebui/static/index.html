@@ -20,7 +20,51 @@
     document.documentElement.className = 'app' + (light ? ' light' : '') + ({ graphite: ' graphite', terminal: ' terminal', paper: ' paper', hc: ' hc' }[t] || '');
   } catch (e) {}
 </script>
-</head>
+\<style id="exelyn-override">
+  :root, [data-theme="dark"], [data-theme="light"] {
+    --bg: #09090b !important;
+    --bg-0: #050506 !important;
+    --bg-1: #0c0c0f !important;
+    --bg-2: #121216 !important;
+    --surface: #121216 !important;
+    --surface-1: #121216 !important;
+    --surface-2: #18181d !important;
+    --panel: #111114 !important;
+    --card: #121216 !important;
+    --border: #23232a !important;
+    --line: #23232a !important;
+    --text: #f5f5f7 !important;
+    --text-0: #f5f5f7 !important;
+    --text-1: #a1a1aa !important;
+    --text-2: #71717a !important;
+    --fg: #f5f5f7 !important;
+    --ink: #f5f5f7 !important;
+    --muted: #a1a1aa !important;
+    --accent: #0a84ff !important;
+    color-scheme: dark !important;
+  }
+  html, body, #app {
+    background-color: #09090b !important;
+    color: #f5f5f7 !important;
+  }
+  body * {
+    border-color: #23232a;
+  }
+  h1, h2, h3, h4, p, span, a, label, li, td, th, div {
+    color: inherit;
+  }
+  .muted, .sub, .hint, small {
+    color: #a1a1aa !important;
+  }
+  input, textarea, select {
+    background-color: #141418 !important;
+    color: #f5f5f7 !important;
+    border: 1px solid #27272a !important;
+  }
+  button {
+    color: #f5f5f7;
+  }
+</style></head>
 <body>
 <div id="root"></div>
 <noscript><p style="padding: 24px; font-family: system-ui">This page needs JavaScript.</p></noscript>
